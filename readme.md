@@ -25,11 +25,11 @@ Raspberry Pi için kalıcı Bluetooth isimli RFCOMM seri terminal köprüsü, et
 <img width="1080" height="728" alt="WhatsApp Image 2026-12-20 at 18 46 03 (1)" src="https://github.com/user-attachments/assets/a48c3a67-2087-42c2-944a-377fca98a2df" />
 
 
-## Kurulum
+## Kurulum 
 
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/REPO_ADIN.git](https://github.com/KULLANICI_ADIN/REPO_ADIN.git)
-cd REPO_ADIN
+git clone https://github.com/celal-sec/raspi-rfcomm-bridge
+cd raspi-rfcomm-bridge
 sudo bash install.sh
 ```
 
