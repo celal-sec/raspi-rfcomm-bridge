@@ -30,7 +30,7 @@ Raspberry Pi için kalıcı Bluetooth isimli RFCOMM seri terminal köprüsü, et
 ```bash
 git clone https://github.com/celal-sec/raspi-rfcomm-bridge
 cd raspi-rfcomm-bridge
-sudo bash install.sh
+sudo bash raspi-rfcomm-bridge.bash
 ```
 
 Kurulumdan sonra menüyü açmak için herhangi bir dizinde şunu yazman yeterli:
