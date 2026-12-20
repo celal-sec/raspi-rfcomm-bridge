@@ -14,7 +14,7 @@ Raspberry Pi için kalıcı Bluetooth isimli RFCOMM seri terminal köprüsü, et
 
 - **Donanım:** Dahili Bluetooth'lu Raspberry Pi (Pi 3, 4, 5, Zero W / Zero 2 W) veya USB Bluetooth adaptörü
 - **Sistem:** Raspberry Pi OS (veya `systemd` + `apt` kullanan Debian tabanlı sistem) ve kurulum sırasında internet bağlantısı
-- **Otomatik Kurulan Paketler:** `bluez`, `util-linux`, `python3-dbus`, `python3-gi` (`install.sh` tarafından kurulur)
+- **Otomatik Kurulan Paketler:** `bluez`, `util-linux`, `python3-dbus`, `python3-gi` (`raspi-rfcomm-bridge.bash` tarafından kurulur)
 - **Telefon Tarafı:** Bluetooth Classic / RFCOMM destekli bir VT100 terminal uygulaması (örn. [RFTERM](https://github.com/hxxr/rfterm))
 
 ## Ekran Görüntüleri
